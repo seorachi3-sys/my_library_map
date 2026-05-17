@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_934dedaff92995856391979e8abb6722 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_934dedaff92995856391979e8abb6722" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_934dedaff92995856391979e8abb6722 = L.map(
+                "map_934dedaff92995856391979e8abb6722",
+                {
+                    center: [35.2025, 129.1233],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0cfe60852e40848e3bd3bdf059817bee = L.tileLayer(
+                "https://xdworld.vworld.kr/2d/midnight/service/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Vworld",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0cfe60852e40848e3bd3bdf059817bee.addTo(map_934dedaff92995856391979e8abb6722);
+        
+    
+            var marker_8f73fb143042dbb90fa84e6be6d964c3 = L.marker(
+                [35.2552, 129.2155],
+                {
+}
+            ).addTo(map_934dedaff92995856391979e8abb6722);
+        
+    
+            var icon_8022d81422766cbc71a3ffcdda668ea1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "book",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e563e9a700fc4b8dba0a48b978d83c8c = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_45a4242e158b9fb0ab170312a38c1258 = $(`<div id="html_45a4242e158b9fb0ab170312a38c1258" style="width: 100.0%; height: 100.0%;"> <div style="width: 300px; height: 400px;"> <h3 style="text-align: center; font-weight: bold;">교리도서관</h3>  <div style="display: flex; aling-items: center; gap: 30px;"> <img src="https://i.postimg.cc/L6sr3JgS/gyolidoseogwan.png" style="width: 150px; height: 100px; border-radius: 10px;"> <div style="width: 55%; font-size: 14px; line-height: 1.6; text-align: center;"> <p style="margin: 0; font-size: 20px; font-weight: bold; color:orange;">독서 온도</b><br> <p style="margin: 0; font-size: 50px; font-weight: bold; color:orange;">70°C<br>  </div> </div>  <div style="text-align: center; border-top: 1px solid #eee; padding-top: 10px; margin-top: 220px;"> <a href="https://dlib.gijang.go.kr/gyori/main.do" target="_blank" style="display: block; text-decoration: none; color: white; background-color: green; padding: 8px; border-radius: 5px; font-size: 13px; font-weight: bold;">교리도서관 홈페이지 방문하기</a>  </div>   </div>`)[0];
+                popup_e563e9a700fc4b8dba0a48b978d83c8c.setContent(html_45a4242e158b9fb0ab170312a38c1258);
+            
+        
+
+        marker_8f73fb143042dbb90fa84e6be6d964c3.bindPopup(popup_e563e9a700fc4b8dba0a48b978d83c8c)
+        ;
+
+        
+    
+    
+            marker_8f73fb143042dbb90fa84e6be6d964c3.bindTooltip(
+                `<div>
+                     <span style="font-size: 15px; ">교리도서관</span>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8f73fb143042dbb90fa84e6be6d964c3.setIcon(icon_8022d81422766cbc71a3ffcdda668ea1);
+            
+    
+            var marker_1d0385f095439fdebc8d44aa94c3e52e = L.marker(
+                [35.2616, 129.2307],
+                {
+}
+            ).addTo(map_934dedaff92995856391979e8abb6722);
+        
+    
+            var icon_1d6bcb2ef4b523a515c33d7c851328f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "book",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8ce6ce79db9fde7a633bf50cf212df20 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1b118726895eeaad0b8719c5aa30acec = $(`<div id="html_1b118726895eeaad0b8719c5aa30acec" style="width: 100.0%; height: 100.0%;"> <div style="width: 300px; height: 400px;"> <h3 style="text-align: center; font-weight: bold;">일광도서관</h3>  <div style="display: flex; aling-items: center; gap: 30px;"> <img src="https://i.postimg.cc/dQNWv4D8/ilgwangdoseogwan.jpg" style="width: 170px; height: 100px; border-radius: 10px;"> <div style="width: 55%; font-size: 14px; line-height: 1.6; text-align: center;"> <p style="margin: 0; font-size: 20px; font-weight: bold; color:orange;">독서 온도</b><br> <p style="margin: 0; font-size: 50px; font-weight: bold; color:orange;">70°C<br>  </div> </div>  <div style="text-align: center; border-top: 1px solid #eee; padding-top: 10px; margin-top: 220px;"> <a href="https://dlib.gijang.go.kr/ilgwang/main.do" target="_blank" style="display: block; text-decoration: none; color: white; background-color: green; padding: 8px; border-radius: 5px; font-size: 13px; font-weight: bold;">일광도서관 홈페이지 방문하기</a>  </div>   </div>`)[0];
+                popup_8ce6ce79db9fde7a633bf50cf212df20.setContent(html_1b118726895eeaad0b8719c5aa30acec);
+            
+        
+
+        marker_1d0385f095439fdebc8d44aa94c3e52e.bindPopup(popup_8ce6ce79db9fde7a633bf50cf212df20)
+        ;
+
+        
+    
+    
+            marker_1d0385f095439fdebc8d44aa94c3e52e.bindTooltip(
+                `<div>
+                     <span style="font-size: 15px; ">일광도서관</span>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1d0385f095439fdebc8d44aa94c3e52e.setIcon(icon_1d6bcb2ef4b523a515c33d7c851328f0);
+            
+    
+            var marker_1a000ce70b0c56b67779b9e26ae8f6b4 = L.marker(
+                [35.1377, 129.0945],
+                {
+}
+            ).addTo(map_934dedaff92995856391979e8abb6722);
+        
+    
+            var icon_eecfec69e5bc9f8e727fe321a2b5bdba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "book",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5573598e76de2984681e113bea74fb89 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_56a2a39b5389101bde5becc44a8a6359 = $(`<div id="html_56a2a39b5389101bde5becc44a8a6359" style="width: 100.0%; height: 100.0%;"> <div style="width: 300px; height: 400px;"> <h3 style="text-align: center; font-weight: bold;">남구도서관</h3>  <div style="display: flex; aling-items: center; gap: 30px;"> <img src="https://i.postimg.cc/L4GzN7nq/namgudoseogwan1.jpg" style="width: 150px; height: 100px; border-radius: 10px;"> <div style="width: 55%; font-size: 14px; line-height: 1.6; text-align: center;"> <p style="margin: 0; font-size: 20px; font-weight: bold; color:orange;">독서 온도</b><br> <p style="margin: 0; font-size: 50px; font-weight: bold; color:orange;">70°C<br>  </div> </div>  <div style="text-align: center; border-top: 1px solid #eee; padding-top: 10px; margin-top: 220px;"> <a href="https://bsnamgu.go.kr/library/" target="_blank" style="display: block; text-decoration: none; color: white; background-color: green; padding: 8px; border-radius: 5px; font-size: 13px; font-weight: bold;">남구도서관 홈페이지 방문하기</a>  </div>   </div>`)[0];
+                popup_5573598e76de2984681e113bea74fb89.setContent(html_56a2a39b5389101bde5becc44a8a6359);
+            
+        
+
+        marker_1a000ce70b0c56b67779b9e26ae8f6b4.bindPopup(popup_5573598e76de2984681e113bea74fb89)
+        ;
+
+        
+    
+    
+            marker_1a000ce70b0c56b67779b9e26ae8f6b4.bindTooltip(
+                `<div>
+                     <span style="font-size: 15px; ">남구도서관</span>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1a000ce70b0c56b67779b9e26ae8f6b4.setIcon(icon_eecfec69e5bc9f8e727fe321a2b5bdba);
+            
+    
+            var marker_0e30d74e00a225e0819fe89c9204cd3f = L.marker(
+                [35.1444, 129.1053],
+                {
+}
+            ).addTo(map_934dedaff92995856391979e8abb6722);
+        
+    
+            var icon_578999bb1525bfedf3e32f62ee663bde = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "book",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_88b64515e34c758728cf0b3bf163daf2 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_2a7c4ef064d5570589d0d27517183a4e = $(`<div id="html_2a7c4ef064d5570589d0d27517183a4e" style="width: 100.0%; height: 100.0%;"> <div style="width: 300px; height: 400px;"> <h3 style="text-align: center; font-weight: bold;">수영구 도서관</h3>  <div style="display: flex; aling-items: center; gap: 30px;"> <img src="https://i.postimg.cc/RZZVfC4w/suyeong-gu-doseogwan.png" style="width: 200px; height: 100px; border-radius: 10px;"> <div style="width: 55%; font-size: 14px; line-height: 1.6; text-align: center;"> <p style="margin: 0; font-size: 20px; font-weight: bold; color:orange;">독서 온도</b><br> <p style="margin: 0; font-size: 50px; font-weight: bold; color:orange;">70°C<br>  </div> </div>  <div style="text-align: center; border-top: 1px solid #eee; padding-top: 10px; margin-top: 220px;"> <a href="https://www.suyeong.go.kr/library/index.suyeong" target="_blank" style="display: block; text-decoration: none; color: white; background-color: green; padding: 8px; border-radius: 5px; font-size: 13px; font-weight: bold;">수영구 도서관 홈페이지 방문하기</a>  </div>   </div>`)[0];
+                popup_88b64515e34c758728cf0b3bf163daf2.setContent(html_2a7c4ef064d5570589d0d27517183a4e);
+            
+        
+
+        marker_0e30d74e00a225e0819fe89c9204cd3f.bindPopup(popup_88b64515e34c758728cf0b3bf163daf2)
+        ;
+
+        
+    
+    
+            marker_0e30d74e00a225e0819fe89c9204cd3f.bindTooltip(
+                `<div>
+                     <span style="font-size: 15px; ">수영구 도서관</span>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0e30d74e00a225e0819fe89c9204cd3f.setIcon(icon_578999bb1525bfedf3e32f62ee663bde);
+            
+    
+            var marker_e9a3e8c7d358e00f0f0e078fde1ccc79 = L.marker(
+                [35.1728, 129.0929],
+                {
+}
+            ).addTo(map_934dedaff92995856391979e8abb6722);
+        
+    
+            var icon_60e336757668bd763f2587427cdcb9e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "book",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_46e0f542566a77054006df6d42da64d1 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_7de8a4fb552eff4c7a14d293c3ce2388 = $(`<div id="html_7de8a4fb552eff4c7a14d293c3ce2388" style="width: 100.0%; height: 100.0%;"> <div style="width: 300px; height: 400px;"> <h3 style="text-align: center; font-weight: bold;">연제만화도서관</h3>  <div style="display: flex; aling-items: center; gap: 30px;"> <img src="https://i.postimg.cc/BZjzjdrj/yeonjemanhwadoseogwan.png" style="width: 150px; height: 100px; border-radius: 10px;"> <div style="width: 55%; font-size: 14px; line-height: 1.6; text-align: center;"> <p style="margin: 0; font-size: 20px; font-weight: bold; color:orange;">독서 온도</b><br> <p style="margin: 0; font-size: 50px; font-weight: bold; color:orange;">70°C<br>  </div> </div>  <div style="text-align: center; border-top: 1px solid #eee; padding-top: 10px; margin-top: 220px;"> <a href="https://www.yeonje.go.kr/manhwalib/main.do" target="_blank" style="display: block; text-decoration: none; color: white; background-color: green; padding: 8px; border-radius: 5px; font-size: 13px; font-weight: bold;">연제만화도서관 홈페이지 방문하기</a>  </div>   </div>`)[0];
+                popup_46e0f542566a77054006df6d42da64d1.setContent(html_7de8a4fb552eff4c7a14d293c3ce2388);
+            
+        
+
+        marker_e9a3e8c7d358e00f0f0e078fde1ccc79.bindPopup(popup_46e0f542566a77054006df6d42da64d1)
+        ;
+
+        
+    
+    
+            marker_e9a3e8c7d358e00f0f0e078fde1ccc79.bindTooltip(
+                `<div>
+                     <span style="font-size: 15px; ">연제만화도서관</span>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e9a3e8c7d358e00f0f0e078fde1ccc79.setIcon(icon_60e336757668bd763f2587427cdcb9e1);
+            
+    
+            var marker_6c557135687c5c62ff901d9559a4119f = L.marker(
+                [35.2168, 129.0119],
+                {
+}
+            ).addTo(map_934dedaff92995856391979e8abb6722);
+        
+    
+            var icon_4b76c3c71554fa79fd70e86c89fa6f7f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "book",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c8d6541738bd3b899744925c16aaddef = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1aa3b29aced5300445e97fae62abeaee = $(`<div id="html_1aa3b29aced5300445e97fae62abeaee" style="width: 100.0%; height: 100.0%;"> <div style="width: 300px; height: 400px;"> <h3 style="text-align: center; font-weight: bold;">덕천도서관</h3>  <div style="display: flex; aling-items: center; gap: 30px;"> <img src="https://i.postimg.cc/SsCz5QXg/deogcheondoseogwan.png" style="width: 150px; height: 100px; border-radius: 10px;"> <div style="width: 55%; font-size: 14px; line-height: 1.6; text-align: center;"> <p style="margin: 0; font-size: 20px; font-weight: bold; color:orange;">독서 온도</b><br> <p style="margin: 0; font-size: 50px; font-weight: bold; color:orange;">70°C<br>  </div> </div>  <div style="text-align: center; border-top: 1px solid #eee; padding-top: 10px; margin-top: 220px;"> <a href="https://www.bsbukgu.go.kr/dclib/index.bsbukgu" target="_blank" style="display: block; text-decoration: none; color: white; background-color: green; padding: 8px; border-radius: 5px; font-size: 13px; font-weight: bold;">덕천도서관 홈페이지 방문하기</a>  </div>  </div>`)[0];
+                popup_c8d6541738bd3b899744925c16aaddef.setContent(html_1aa3b29aced5300445e97fae62abeaee);
+            
+        
+
+        marker_6c557135687c5c62ff901d9559a4119f.bindPopup(popup_c8d6541738bd3b899744925c16aaddef)
+        ;
+
+        
+    
+    
+            marker_6c557135687c5c62ff901d9559a4119f.bindTooltip(
+                `<div>
+                     <span style="font-size: 15px; ">덕천도서관</span>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6c557135687c5c62ff901d9559a4119f.setIcon(icon_4b76c3c71554fa79fd70e86c89fa6f7f);
+            
+    
+            tile_layer_0cfe60852e40848e3bd3bdf059817bee.addTo(map_934dedaff92995856391979e8abb6722);
+        
+    
+                marker_8f73fb143042dbb90fa84e6be6d964c3.setIcon(icon_8022d81422766cbc71a3ffcdda668ea1);
+            
+    
+                marker_1d0385f095439fdebc8d44aa94c3e52e.setIcon(icon_1d6bcb2ef4b523a515c33d7c851328f0);
+            
+    
+                marker_1a000ce70b0c56b67779b9e26ae8f6b4.setIcon(icon_eecfec69e5bc9f8e727fe321a2b5bdba);
+            
+    
+                marker_0e30d74e00a225e0819fe89c9204cd3f.setIcon(icon_578999bb1525bfedf3e32f62ee663bde);
+            
+    
+                marker_e9a3e8c7d358e00f0f0e078fde1ccc79.setIcon(icon_60e336757668bd763f2587427cdcb9e1);
+            
+    
+                marker_6c557135687c5c62ff901d9559a4119f.setIcon(icon_4b76c3c71554fa79fd70e86c89fa6f7f);
+            
+    
+            tile_layer_0cfe60852e40848e3bd3bdf059817bee.addTo(map_934dedaff92995856391979e8abb6722);
+        
+    
+                marker_8f73fb143042dbb90fa84e6be6d964c3.setIcon(icon_8022d81422766cbc71a3ffcdda668ea1);
+            
+    
+                marker_1d0385f095439fdebc8d44aa94c3e52e.setIcon(icon_1d6bcb2ef4b523a515c33d7c851328f0);
+            
+    
+                marker_1a000ce70b0c56b67779b9e26ae8f6b4.setIcon(icon_eecfec69e5bc9f8e727fe321a2b5bdba);
+            
+    
+                marker_0e30d74e00a225e0819fe89c9204cd3f.setIcon(icon_578999bb1525bfedf3e32f62ee663bde);
+            
+    
+                marker_e9a3e8c7d358e00f0f0e078fde1ccc79.setIcon(icon_60e336757668bd763f2587427cdcb9e1);
+            
+    
+                marker_6c557135687c5c62ff901d9559a4119f.setIcon(icon_4b76c3c71554fa79fd70e86c89fa6f7f);
+            
+</script>
+</html>
